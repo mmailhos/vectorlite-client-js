@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-examples/
+*.log
+.DS_Store
+*.vim
+*.vlc
+.vscode/
+.idea/
+
+# Compiled TypeScript files (keep package.json and config files)
+*.js
+*.d.ts
+!*.config.js
+!demo.sh
+
